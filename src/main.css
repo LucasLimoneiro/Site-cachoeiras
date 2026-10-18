@@ -1,0 +1,82 @@
+/* ═══════════════════════════════════════════════════
+   VÉU DA MANTIQUEIRA — DESIGN SYSTEM (DARK EDITORIAL)
+   ═══════════════════════════════════════════════════ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Cores */
+  --bg:            #0a0a0a;
+  --bg-elevated:   #111111;
+  --bg-card:       #1a1a1a;
+  --bg-glass:      rgba(20, 20, 20, 0.85);
+
+  --text:          #f5f5f0;
+  --text-secondary:#c9c9c2;
+  --text-muted:    #888880;
+
+  --accent:        #a8b98f;
+  --accent-light:  #b9c9a0;
+  --accent-dark:   #8a9a72;
+
+  --border:        rgba(255, 255, 255, 0.08);
+  --border-accent: rgba(168, 185, 143, 0.3);
+
+  /* Tipografia */
+  --font-serif:    'Cormorant Garamond', 'Georgia', serif;
+  --font-sans:     'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Espacamento */
+  --radius:        12px;
+  --radius-lg:     16px;
+
+  /* Sombras */
+  --shadow-sm:     0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md:     0 4px 20px rgba(0, 0, 0, 0.4);
+  --shadow-lg:     0 8px 40px rgba(0, 0, 0, 0.5);
+
+  /* Transicoes */
+  --ease-out:      cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-smooth:   cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+}
