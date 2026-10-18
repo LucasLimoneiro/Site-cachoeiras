@@ -10,10 +10,13 @@ export default defineConfig({
     vue(),
     vueDevTools(),
   ],
-  base: '/extensao/projeto13/',
+  base: '/',
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url))
     },
+  },
+  preview: {
+    allowedHosts: true,
   },
 })
